@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Electron paths and proton accounting</title>
+<desc id="desc">Electron paths and proton accounting — original instructional schematic</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#425a6c"/></marker></defs>
+<rect width="960" height="500" fill="#fff"/>
+<text x="480" y="40" font-family="DejaVu Sans, sans-serif" font-size="26" text-anchor="middle" fill="#17354b" font-weight="bold">Electron paths and proton accounting</text>
+<text x="480" y="80" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">Intermembrane space</text>
+<rect x="45" y="178" width="870" height="96" rx="8" fill="#e2e8f0"/>
+<rect x="125" y="184" width="70" height="84" rx="9" fill="#c7e4ea" stroke="#56788a" stroke-width="2"/>
+<text x="160.0" y="233.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">I</text>
+<line x1="160" y1="178" x2="160" y2="119" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="160" y="110" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#17354b" font-weight="normal">4 H⁺</text>
+<rect x="405" y="184" width="70" height="84" rx="9" fill="#c7e4ea" stroke="#56788a" stroke-width="2"/>
+<text x="440.0" y="233.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">III</text>
+<line x1="440" y1="178" x2="440" y2="119" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="440" y="110" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#17354b" font-weight="normal">4 H⁺</text>
+<rect x="615" y="184" width="70" height="84" rx="9" fill="#c7e4ea" stroke="#56788a" stroke-width="2"/>
+<text x="650.0" y="233.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">IV</text>
+<line x1="650" y1="178" x2="650" y2="119" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="650" y="110" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#17354b" font-weight="normal">2 H⁺</text>
+<rect x="265" y="286" width="75" height="54" rx="9" fill="#dfe9ed" stroke="#56788a" stroke-width="2"/>
+<text x="302.5" y="320.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">II</text>
+<rect x="270" y="202" width="55" height="48" rx="9" fill="#fff" stroke="#56788a" stroke-width="2"/>
+<text x="297.5" y="233.0" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#17354b" font-weight="normal">Q</text>
+<rect x="535" y="202" width="65" height="48" rx="9" fill="#fff" stroke="#56788a" stroke-width="2"/>
+<text x="567.5" y="233.0" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle" fill="#17354b" font-weight="normal">Cyt c</text>
+<line x1="195" y1="226" x2="270" y2="226" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="325" y1="226" x2="405" y2="226" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="475" y1="226" x2="535" y2="226" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="600" y1="226" x2="615" y2="226" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="300" y1="286" x2="300" y2="252" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="130" y="311" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">NADH</text>
+<line x1="130" y1="288" x2="160" y2="270" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="303" y="369" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">Succinate</text>
+<line x1="303" y1="345" x2="303" y2="340" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="810" y="176" width="90" height="100" rx="9" fill="#cfe8d6" stroke="#56788a" stroke-width="2"/>
+<text x="855.0" y="219.0" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">ATP</text>
+<text x="855.0" y="247.0" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">Synthase</text>
+<line x1="855" y1="120" x2="855" y2="174" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="855" y="105" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">H⁺</text>
+<line x1="855" y1="277" x2="855" y2="315" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="855" y="338" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" fill="#17354b" font-weight="normal">H⁺</text>
+<text x="855" y="365" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle" fill="#17354b" font-weight="normal">ADP + Pᵢ → ATP</text>
+<line x1="685" y1="225" x2="746" y2="225" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="744" y="199" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">½ O₂</text>
+<text x="748" y="257" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">H₂O</text>
+<text x="480" y="399" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">Matrix</text>
+<text x="480" y="451" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" fill="#17354b" font-weight="normal">10 H⁺ / NADH    |    6 H⁺ / Q-level pair</text>
+</svg>

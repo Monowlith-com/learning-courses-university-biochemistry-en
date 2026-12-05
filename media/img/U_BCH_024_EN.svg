@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Carbon and redox pathways</title>
+<desc id="desc">Carbon and redox pathways — original instructional schematic</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#425a6c"/></marker></defs>
+<rect width="960" height="500" fill="#fff"/>
+<text x="480" y="40" font-family="DejaVu Sans, sans-serif" font-size="26" text-anchor="middle" fill="#17354b" font-weight="bold">Carbon and redox pathways</text>
+<rect x="345" y="71" width="270" height="54" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="480.0" y="105.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">Glucose-6-phosphate</text>
+<rect x="55" y="200" width="260" height="76" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="185.0" y="231.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">Oxidative phase</text>
+<text x="185.0" y="259.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">C₅ + CO₂ + 2 NADPH</text>
+<rect x="355" y="200" width="250" height="76" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="480.0" y="231.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">Glycolysis</text>
+<text x="480.0" y="259.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">C₃ intermediates</text>
+<rect x="645" y="200" width="260" height="76" rx="9" fill="#f6e8cb" stroke="#56788a" stroke-width="2"/>
+<text x="775.0" y="231.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">Gluconeogenesis</text>
+<text x="775.0" y="259.0" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">energy expenditure</text>
+<line x1="345" y1="105" x2="185" y2="196" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="480" y1="125" x2="480" y2="196" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="775" y1="199" x2="615" y2="105" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="55" y="340" width="260" height="75" rx="9" fill="#e8f1f5" stroke="#56788a" stroke-width="2"/>
+<text x="185.0" y="370.5" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">Nonoxidative</text>
+<text x="185.0" y="398.5" font-family="DejaVu Sans, sans-serif" font-size="21" text-anchor="middle" fill="#17354b" font-weight="normal">3 C₅ → 2 C₆ + C₃</text>
+<line x1="185" y1="276" x2="185" y2="336" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="315" y1="377" x2="476" y2="278" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="645" y="340" width="260" height="75" rx="9" fill="#f6e8cb" stroke="#56788a" stroke-width="2"/>
+<text x="775.0" y="370.5" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">2 pyruvate → glucose</text>
+<text x="775.0" y="398.5" font-family="DejaVu Sans, sans-serif" font-size="17" text-anchor="middle" fill="#17354b" font-weight="normal">4 ATP + 2 GTP + 2 NADH</text>
+<line x1="775" y1="340" x2="775" y2="279" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="480" y="466" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="middle" fill="#17354b" font-weight="normal">Distinct accounting boundaries</text>
+</svg>

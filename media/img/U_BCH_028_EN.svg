@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Interorgan Cori cycle</title>
+<desc id="desc">Interorgan Cori cycle — original instructional schematic</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#425a6c"/></marker></defs>
+<rect width="960" height="500" fill="#fff"/>
+<text x="480" y="40" font-family="DejaVu Sans, sans-serif" font-size="26" text-anchor="middle" fill="#17354b" font-weight="bold">Interorgan Cori cycle</text>
+<rect x="55" y="155" width="250" height="156" rx="9" fill="#d9ece4" stroke="#56788a" stroke-width="2"/>
+<text x="180.0" y="226.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">Peripheral cells</text>
+<text x="180.0" y="254.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">+2 ATP</text>
+<rect x="655" y="155" width="250" height="156" rx="9" fill="#f6e8cb" stroke="#56788a" stroke-width="2"/>
+<text x="780.0" y="226.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">Liver</text>
+<text x="780.0" y="254.0" font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#17354b" font-weight="normal">−4 ATP −2 GTP</text>
+<line x1="655" y1="190" x2="309" y2="190" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="305" y1="274" x2="651" y2="274" stroke="#425a6c" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="480" y="170" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" fill="#17354b" font-weight="normal">Glucose (C₆)</text>
+<text x="480" y="258" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle" fill="#17354b" font-weight="normal">2 Lactate (C₃)</text>
+<text x="480" y="410" font-family="DejaVu Sans, sans-serif" font-size="24" text-anchor="middle" fill="#17354b" font-weight="normal">Net cost: 4 ATP equivalents</text>
+</svg>
